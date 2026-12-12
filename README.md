@@ -6,19 +6,19 @@
 Lichtshow im Takt. Du wählst Genre und Intensität und greifst ein, wenn du willst.
 Bedienung am Rechner, im Browser und am iPad oder iPhone.
 
-## Download (Version 0.13.0)
+## Download (Version 0.14.0)
 
 | Windows | Mac mit Apple Silicon | Mac mit Intel |
 |:---:|:---:|:---:|
-| **[⬇ Installer (.msi)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.13.0/Sitz-Light-0.13.0-windows-x64.msi)** | **[⬇ Image (.dmg)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.13.0/Sitz-Light-0.13.0-macos-apple-silicon.dmg)** | **[⬇ Image (.dmg)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.13.0/Sitz-Light-0.13.0-macos-intel.dmg)** |
+| **[⬇ Installer (.msi)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.0/Sitz-Light-0.14.0-windows-x64.msi)** | **[⬇ Image (.dmg)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.0/Sitz-Light-0.14.0-macos-apple-silicon.dmg)** | **[⬇ Image (.dmg)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.0/Sitz-Light-0.14.0-macos-intel.dmg)** |
 
 Alle Versionen: **[Releases](../../releases)**.
 
-<p align="center"><img src="bilder/live.png" alt="Live: Bühne, Automatik, Szenen, Genre und Intensität auf einen Blick" width="860"><br><sub>Live: Bühne, Automatik, Szenen, Genre und Intensität auf einen Blick</sub></p>
+<p align="center"><img src="bilder/live.png" alt="Live: Bühne in 3D, Automatik, Szenen, Genre und Intensität auf einen Blick" width="860"><br><sub>Live: Bühne in 3D, Automatik, Szenen, Genre und Intensität auf einen Blick</sub></p>
 
-<p align="center"><img src="bilder/launchpad.png" alt="Launchpad: eigene Knöpfe für alles, was du oft brauchst" width="860"><br><sub>Launchpad: eigene Knöpfe für alles, was du oft brauchst</sub></p>
+<p align="center"><img src="bilder/launchpad.png" alt="Launchpad: eigene Knöpfe und Fader für alles, was du oft brauchst" width="860"><br><sub>Launchpad: eigene Knöpfe und Fader für alles, was du oft brauchst</sub></p>
 
-<p align="center"><img src="bilder/buehne.png" alt="Bühne: Lampen dorthin ziehen, wo sie stehen" width="860"><br><sub>Bühne: Lampen dorthin ziehen, wo sie stehen</sub></p>
+<p align="center"><img src="bilder/buehne.png" alt="Bühne: Lampen und Flächen dorthin ziehen, wo sie stehen" width="860"><br><sub>Bühne: Lampen und Flächen dorthin ziehen, wo sie stehen</sub></p>
 
 <p align="center"><img src="bilder/szenen.png" alt="Szenen-Baukasten: eigene Szenen mit Vorschau, ohne dass eine Lampe leuchtet" width="860"><br><sub>Szenen-Baukasten: eigene Szenen mit Vorschau, ohne dass eine Lampe leuchtet</sub></p>
 
@@ -40,6 +40,23 @@ Alle Versionen: **[Releases](../../releases)**.
   Handy im selben Netz, gekoppelt per PIN oder QR-Code.
 
 ## Neu
+
+### Version 0.14.0 (12.12.2026)
+
+- **Neues Aussehen:** ruhiger, dichter, besser lesbar. Oben in jeder Ansicht stehen jetzt Automatik, Tempo, Taktpunkte und Tap; darunter zeigt ein Streifen, welcher Liedteil gerade läuft und was davor war.
+- **Die Bühne in 3D:** Live zeigt deine Lampen im Raum, mit Lichtkegeln und Dunst. Mit einem Knopf wechselst du zurück zur 2D-Ansicht. Hat ein Gerät zu wenig Leistung, schaltet Sitz Light von selbst auf 2D.
+- **Moving Heads einmessen:** Fahr mit jedem Moving Head einmal die vier Ecken der Tanzfläche an. Danach weiß Sitz Light, wo er hängt, und alle Bewegungen bleiben auf der Tanzfläche. Die Einmessung speicherst du je Ort und wählst sie beim nächsten Mal wieder aus.
+- **Verfolgen:** Ein Knopf (Taste V), und die Moving Heads folgen deinem Finger oder der Maus auf der Bühne, zum Beispiel beim Eröffnungstanz. „Zentrieren“ holt sie in die Mitte, „Zurück“ gibt sie der Automatik wieder.
+- **Probe-Modus:** Probiere Szenen und Genres zu Hause aus, mit Musik aus einer Datei, ohne dass eine Lampe angesteuert wird. Der Probe-Modus ist deutlich markiert; zurück zu „Live“ geht es nur mit Rückfrage.
+- **Bühnenplan zum Anfassen:** Lampen, Tanzfläche und DJ-Pult ziehst du an ihren Platz, Flächen lassen sich an den Griffen größer ziehen und drehen. Die Lampe bleibt jetzt genau unter dem Finger.
+- **Der Takt sitzt besser:** Sitz Light merkt, wenn es einen halben Schlag neben dem Beat liegt, und rückt sich selbst zurecht. Tippst du den Takt selbst, hält Sitz Light daran fest und führt nur noch fein am Bass nach, bis du „Tap lösen“ drückst.
+- **Erkennung je Genre:** Ein Genre kann jetzt eigene Feinwerte dafür mitbringen, wie Sitz Light Build-up, Drop und ruhige Stellen erkennt. Zum Start haben das 70er, 80er, 2000er, 2010er und Dinner; die anderen Genres nutzen die bisherigen Werte. Eigene Genres übernehmen die Werte ihres Vorbilds.
+- **Der Einstieg nach einer Pause** wird häufiger getroffen, auch wenn die Musik danach etwas leiser weiterläuft als vorher.
+- **Favoriten in Live:** Du bestimmst, welche Genres und Farben in Live direkt als Knopf stehen; alle anderen findest du unter „Mehr …“.
+- **Fader im Launchpad:** je ein Helligkeits-Regler für Hintergrund-Licht (Ambient), Show-Licht und Akzente, zusätzlich zum Master. Blackout, Blinder und alle Sicherheitsgrenzen bleiben davon unberührt.
+- **Sicher bei Abstürzen:** Stürzt das Programmfenster mitten in der Show ab, läuft das Licht einfach weiter, und das Fenster startet neu. Kommt es nicht wieder, bedienst du über den Browser weiter. Blackout bleibt jederzeit erreichbar.
+- **Neue Tasten:** J und K für langsameres und schnelleres Effekt-Tempo, V für Verfolgen, Komma und Punkt schieben den Takt etwas früher oder später. Deine eigene Tastenbelegung bleibt.
+- **Deine Einstellungen bleiben:** Lampen, Szenen, Genres, Farben und deine eigenen Anordnungen werden übernommen. Wer Live oder das Launchpad nie umgestellt hat, bekommt die neue Standard-Anordnung.
 
 ### Version 0.13.0 (10.12.2026)
 
@@ -70,12 +87,6 @@ Alle Versionen: **[Releases](../../releases)**.
 - **Hintergrund**: Grau, Schwarz, Carbon oder ein eigenes Foto (wird automatisch abgedunkelt, damit alles lesbar bleibt).
 - **Lernen aus Eingriffen** ist jetzt ein Schalter und ab Werk aus. Ausgeschaltet gelten die Werkswerte; das Gelernte bleibt gespeichert und wirkt wieder, sobald du einschaltest.
 - Auswahllisten im Director lesbar, djsitz.com in der Kopfzeile, sicherer Start, wenn Sitz Light schon läuft.
-
-### Version 0.11.1 (31.10.2026)
-
-- **Ruhigerer Build-up**: Vor dem Drop baut das Licht die Spannung jetzt über Helligkeit, kräftiger werdende Farben und schneller werdende Moving Heads auf, statt über schnelles Geflacker. Eine Szene steigert sich bis zum Drop, statt alle paar Takte zu wechseln. Lichtblitze gibst du weiterhin selbst per Strobe-Knopf dazu.
-- **Segmente zusammenfassen**: Bei Geräten mit mehreren Segmenten (z. B. LED-Bars) stellst du unter Geräte → Patch ein, wie viele Segmente zusammen leuchten. Standard: höchstens vier Blöcke je Gerät, das wirkt ruhiger.
-- **Szenen-Vorschau**: Läuft die Show, zeigt das Licht eine neu hinzugefügte Szene nicht mehr von selbst. Mit ▶ fragt Sitz Light vorher, ob die laufende Show kurz unterbrochen werden soll.
 
 ## Systemvoraussetzungen
 
@@ -114,11 +125,11 @@ Für das beste Zusammenspiel von Musik und Licht empfehlen wir drei Bausteine:
 
 ## Als Nächstes geplant
 
-- **Mehr Ausfallsicherheit**: Programmfenster startet nach einem Fehler neu, ohne dass die Show stoppt; Sicherung der Show vor dem Gig.
-- **Liedteile noch genauer**: Breakdowns und Pausen vor dem Drop noch sicherer erkennen, weniger Drops an falscher Stelle.
+- **Mehr Ausfallsicherheit**: Sicherung der Show vor dem Gig, noch längere Dauertests.
+- **Liedteile noch genauer**: lange Pausen vor dem Drop sicherer von Breakdowns unterscheiden, weniger Drops an falscher Stelle, die „1“ im Takt sicherer treffen.
 - **Takt bei langsamen Liedern**: langsamere Lieder sicherer erkennen; Art-Net-Nodes im Netz auf Knopfdruck finden.
-- **Bühnenplan ausbauen**: Moving Heads grafisch einrichten (Zielpunkte, sichere und gesperrte Bereiche), später eine 3D-Vorschau.
-- **Verfolgen**: Moving Heads folgen dem Finger auf dem Bühnenplan, zum Beispiel aufs Brautpaar beim Eröffnungstanz.
+- **Verfolgen ausbauen**: Zielhöhe über dem Boden (zum Beispiel Brusthöhe), am iPad mehrere Finger für mehrere Moving Heads.
+- **Bühne ausbauen**: gesperrte Bereiche (zum Beispiel das DJ-Pult) direkt im Plan einzeichnen.
 - **Mehr für Moving Heads**: Gobos und Prismen in Szenen.
 - **rekordbox-Anbindung** über rkbx_link richtig einbauen und testen (bisher experimentell).
 - **Live eingreifen**: eigener MIDI-Controller.
