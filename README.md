@@ -6,11 +6,11 @@
 Lichtshow im Takt. Du wählst Genre und Intensität und greifst ein, wenn du willst.
 Bedienung am Rechner, im Browser und am iPad oder iPhone.
 
-## Download (Version 0.14.0)
+## Download (Version 0.14.1)
 
 | Windows | Mac mit Apple Silicon | Mac mit Intel |
 |:---:|:---:|:---:|
-| **[⬇ Installer (.msi)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.0/Sitz-Light-0.14.0-windows-x64.msi)** | **[⬇ Image (.dmg)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.0/Sitz-Light-0.14.0-macos-apple-silicon.dmg)** | **[⬇ Image (.dmg)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.0/Sitz-Light-0.14.0-macos-intel.dmg)** |
+| **[⬇ Installer (.msi)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.1/Sitz-Light-0.14.1-windows-x64.msi)** | **[⬇ Image (.dmg)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.1/Sitz-Light-0.14.1-macos-apple-silicon.dmg)** | **[⬇ Image (.dmg)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.1/Sitz-Light-0.14.1-macos-intel.dmg)** |
 
 Alle Versionen: **[Releases](../../releases)**.
 
@@ -40,6 +40,17 @@ Alle Versionen: **[Releases](../../releases)**.
   Handy im selben Netz, gekoppelt per PIN oder QR-Code.
 
 ## Neu
+
+### Version 0.14.1 (13.12.2026)
+
+- **Sicherheit bei Lasern:** Reine Laser-Geräte werden jetzt immer als Laser erkannt und bleiben gesperrt, bis du sie für genau dieses Gerät freigibst. Solange ein Laser gesperrt ist, bleibt das ganze Gerät dunkel. **Hast du einen Laser in deiner Lampenliste, spiel dieses Update bitte ein.**
+- **Nach dem Einmessen bewegen sich die Moving Heads wirklich:** Die eingemessene Tanzfläche ist jetzt selbst die Grenze für alle Bewegungen. Einen „sicheren Bereich“ musst du dafür nicht mehr von Hand eintragen; er gilt nur noch, wenn du ohne Einmessung fährst, und steht bei der Lampe unter „Erweitert“. Deine bisherigen Werte bleiben erhalten.
+- **Einmessen klappt auch bei günstigen Moving Heads:** Trag im Einmess-Assistenten die Höhe der Lampe ein. Damit findet Sitz Light heraus, wie sie hängt, auch wenn die Gradangaben im Lampentyp fehlen oder nicht stimmen. Der Assistent sagt dir, was fehlt.
+- **3D zeigt nur, was stimmt:** Weiß Sitz Light noch nicht, wie ein Moving Head hängt, zeigt es keinen falschen Lichtkegel mehr, sondern bittet ums Einmessen.
+- **Warum steht ein Moving Head?** Live zeigt über der Bühne den Grund, mit dem passenden Knopf: zum Beispiel „Bewegen nicht freigegeben“, „Verfolgen aktiv“ oder „Einmessung unvollständig“.
+- **Traversen und Stative:** Im Bühnenplan gibt es jetzt Traversen, Türme, Torbögen und Stative mit T-Bar. Ziehst du eine Lampe nah an eine Traverse, rastet sie ein, übernimmt die Höhe und bewegt sich mit, wenn du die Traverse verschiebst.
+- **Die Bühne sieht aus wie eine Bühne:** Das DJ-Pult hat zwei Decks und einen Mixer, und jede Lampenart hat ihr eigenes Aussehen in 2D und 3D. Der Kopf eines Moving Heads dreht sich mit.
+- **Deine Einstellungen bleiben:** Lampen, Bühnenplan, Einmessungen und Szenen werden übernommen. Lampen ohne Traverse stehen, wo sie standen.
 
 ### Version 0.14.0 (12.12.2026)
 
@@ -72,21 +83,6 @@ Alle Versionen: **[Releases](../../releases)**.
 - **iPad und Handy:** Gekoppelte Geräte bleiben gekoppelt. Zeigt ein Gerät nach dem Update trotzdem „nicht gekoppelt“ oder die alte Oberfläche, die Seite einmal neu laden und, falls nötig, unter Einrichten → Tasten & Fernbedienung neu koppeln.
 - **Deine Einstellungen bleiben:** Lampen, Anordnungen, eigene Szenen, eigene Shows (jetzt „Anlass“), Farben und Genres werden übernommen. Vor der Übernahme eigener Szenen legt Sitz Light eine Sicherungskopie an.
 - **Neue Empfehlung für den Licht-Rechner:** Mac mit Apple Silicon oder Intel-Mac ab etwa 2018 mit macOS ab 13, oder Windows 11 (Windows 10 läuft ohne Gewähr). Ältere Rechner bleiben als Fernbedienung im Browser nutzbar.
-
-### Version 0.12.0 (06.11.2026)
-
-- **Wichtig nach dem Update: iPad und Handy einmal neu koppeln.** Am Licht-Rechner unter Einstellungen → Bedienung „Neues Gerät koppeln“ wählen und am iPad bzw. Handy die PIN eingeben oder den QR-Code abfotografieren.
-- **Deine Anordnung bleibt erhalten**: Anordnung von Live und Launchpad, Knöpfe mit Namen und Farben, Fußzeile und Hintergrund werden jetzt dauerhaft gespeichert. In den Testversionen gingen sie nach einem Neustart verloren; richte sie nach dem Update bitte einmal neu ein.
-- **iPad und Handy koppeln**: Nur gekoppelte Geräte dürfen Sitz Light bedienen. Am Licht-Rechner unter Einstellungen → Bedienung „Neues Gerät koppeln“ wählen, dann am iPad die PIN eingeben oder den QR-Code abfotografieren. Für jedes Gerät wählst du „Bedienen“ (nur Live) oder „Einrichten“ (alles). Nach dem Update müssen iPad und Handy einmal neu gekoppelt werden.
-- **Live und Launchpad nach deinen Wünschen**: Beide nutzen den ganzen Bildschirm, ohne Scrollen. Mit „Anordnen“ (oben) verschiebst du Bausteine frei und änderst ihre Größe, mit oder ohne Raster, getrennt für Rechner, iPad quer, iPad hoch und Handy. Nichts überlappt.
-- **Launchpad als eigener Reiter**: Jede Funktion lässt sich als Knopf ablegen (Blinder, Strobe, Laser, Farben, Shows, Genres, Phrasen, Szenen, Momente, Master, Mover …), mit eigenem Namen und eigener Farbe. Der Name darf bis drei Zeilen lang sein, die Schrift passt sich an. Blinder, Strobe und Laser tragen immer ein Warnzeichen. Eingerastet laufen Blinder und Strobe höchstens die eingestellte Zeit (Standard 10 s, höchstens 30 s) mit Countdown.
-- **Fußzeile auf allen Reitern**: flach, über die ganze Breite, mit Master, Blinder, Strobe, Laser und Blackout; Reihenfolge und Breite wählbar, Tap und BPM auf Wunsch. **Blackout ist immer da** und lässt sich nicht entfernen.
-- **Aufgeräumter Auto-Director**: kompakte Auswahllisten für Show, Genre, Farben, Phrase, Pulsieren, Mover-Show und Tempo, darüber eine schmale Statuszeile.
-- **Neues Aussehen**: ruhige Flächen statt Kästen, eigene große Auswahllisten zum Antippen, leuchtende Lampen im Simulator. Die Einstellungen sind in fünf Gruppen sortiert: Anzeige, Bedienung, Audio & Takt, Ausgabe, System.
-- **Mover von Hand**: Moving Heads mit dem Finger oder den Pfeiltasten ausrichten, immer im sicheren Bereich, Positionen speichern, mit einem Knopf zurück an den Director.
-- **Hintergrund**: Grau, Schwarz, Carbon oder ein eigenes Foto (wird automatisch abgedunkelt, damit alles lesbar bleibt).
-- **Lernen aus Eingriffen** ist jetzt ein Schalter und ab Werk aus. Ausgeschaltet gelten die Werkswerte; das Gelernte bleibt gespeichert und wirkt wieder, sobald du einschaltest.
-- Auswahllisten im Director lesbar, djsitz.com in der Kopfzeile, sicherer Start, wenn Sitz Light schon läuft.
 
 ## Systemvoraussetzungen
 
