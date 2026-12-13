@@ -1,45 +1,81 @@
 <p align="center"><img src="logo.png" alt="Sitz Light" width="320"></p>
 
-# Sitz Light
+<h1 align="center">Sitz Light</h1>
 
-**Lichtsoftware für mobile DJs.** Sitz Light hört die Musik und fährt dazu von selbst eine
-Lichtshow im Takt. Du wählst Genre und Intensität und greifst ein, wenn du willst.
-Bedienung am Rechner, im Browser und am iPad oder iPhone.
+<p align="center"><b>Die Lichtshow fährt sich selbst. Du legst auf.</b></p>
 
-## Download (Version 0.14.1)
+<p align="center">
+<a href="#download">Download</a> ·
+<a href="#was-sitz-light-kann">Funktionen</a> ·
+<a href="#erste-schritte">Erste Schritte</a> ·
+<a href="#systemvoraussetzungen">Systemvoraussetzungen</a>
+</p>
+
+<p align="center"><img src="bilder/titel.png" alt="Die Bühne in 3D: So sieht die Show aus, bevor eine Lampe leuchtet" width="760"><br><sub>Die Bühne in 3D: So sieht die Show aus, bevor eine Lampe leuchtet</sub></p>
+
+Sitz Light ist eine DMX-Lichtsoftware für mobile DJs. Sie hört die Musik, erkennt
+Takt und Liedteile und fährt dazu von selbst eine Lichtshow, die zum Song passt. Du wählst
+Genre und Intensität und greifst ein, wann du willst: am Rechner, am iPad oder am Handy im
+Browser.
+
+## Download (Version 0.14.2)
 
 | Windows | Mac mit Apple Silicon | Mac mit Intel |
 |:---:|:---:|:---:|
-| **[⬇ Installer (.msi)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.1/Sitz-Light-0.14.1-windows-x64.msi)** | **[⬇ Image (.dmg)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.1/Sitz-Light-0.14.1-macos-apple-silicon.dmg)** | **[⬇ Image (.dmg)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.1/Sitz-Light-0.14.1-macos-intel.dmg)** |
+| **[⬇ Installer (.msi)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.2/Sitz-Light-0.14.2-windows-x64.msi)** | **[⬇ Image (.dmg)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.2/Sitz-Light-0.14.2-macos-apple-silicon.dmg)** | **[⬇ Image (.dmg)](https://github.com/Sitz9/sitz-light-releases/releases/download/v0.14.2/Sitz-Light-0.14.2-macos-intel.dmg)** |
 
-Alle Versionen: **[Releases](../../releases)**.
+iPad, iPhone und Browser brauchen keine Installation. Alle Versionen: **[Releases](../../releases)**.
+
+## Was Sitz Light kann
+
+| Funktion | Was sie für dich tut |
+|---|---|
+| **Automatik im Takt** | Hört die Musik über einen Audio-Eingang, hält den Takt und wählt passende Szenen. Tap-Tempo als Rückfall. |
+| **Liedteile** | Erkennt Intro, Groove, Build-up, Drop und Breakdown. Bricht die Musik weg, wird das Licht ruhig; am Drop steigt es wieder ein. |
+| **Genre und Intensität** | Ein Antippen gibt dem Licht den Charakter der Musik, von House über die 70er bis heute, von ruhig bis Eskalation. |
+| **Live, Launchpad, iPad** | Szenen als große Knöpfe, ein Launchpad mit eigenen Knöpfen und Fadern, frei belegbare Tasten. Fernbedienung per iPad oder Handy im selben Netz, gekoppelt per PIN oder QR-Code. |
+| **Bühne in 3D mit Probe-Modus** | Lampen, Traversen und Stative im Plan anordnen und die Show in 3D ansehen. Im Probe-Modus geht garantiert nichts an die Lampen. |
+| **Einmessen und Verfolgen** | Vier Ecken der Tanzfläche anfahren, dann treffen die Moving Heads jeden Punkt. Beim Verfolgen folgen sie Finger oder Maus. |
+| **Eigene Szenen** | Im Baukasten festlegen, was welche Lampengruppe macht, mit Vorschau auf dem Bühnenplan. |
+| **Jede DMX-Lampe** | Über 2.000 Lampen in der Datenbank, eigene in wenigen Minuten angelegt. Ausgabe über Art-Net oder USB-DMX. |
+| **Sicherheit zuerst** | Moving Heads nur über der eingemessenen Fläche und mit Tempo-Grenze, Strobe nur per Hand und nur nach Freigabe, Laser gesperrt bis zur Freigabe, Blackout geht immer. |
+| **Ohne Internet** | Läuft ohne Konto und ohne Datensammlung. Updates werden nur angeboten, nie während einer Show installiert. |
 
 <p align="center"><img src="bilder/live.png" alt="Live: Bühne in 3D, Automatik, Szenen, Genre und Intensität auf einen Blick" width="860"><br><sub>Live: Bühne in 3D, Automatik, Szenen, Genre und Intensität auf einen Blick</sub></p>
 
 <p align="center"><img src="bilder/launchpad.png" alt="Launchpad: eigene Knöpfe und Fader für alles, was du oft brauchst" width="860"><br><sub>Launchpad: eigene Knöpfe und Fader für alles, was du oft brauchst</sub></p>
 
-<p align="center"><img src="bilder/buehne.png" alt="Bühne: Lampen und Flächen dorthin ziehen, wo sie stehen" width="860"><br><sub>Bühne: Lampen und Flächen dorthin ziehen, wo sie stehen</sub></p>
+<p align="center"><img src="bilder/verfolgen.png" alt="Verfolgen: Die Moving Heads folgen Finger oder Maus auf der Tanzfläche" width="860"><br><sub>Verfolgen: Die Moving Heads folgen Finger oder Maus auf der Tanzfläche</sub></p>
+
+<p align="center"><img src="bilder/buehne.png" alt="Bühne: Lampen, Traversen und Flächen dorthin ziehen, wo sie stehen" width="860"><br><sub>Bühne: Lampen, Traversen und Flächen dorthin ziehen, wo sie stehen</sub></p>
 
 <p align="center"><img src="bilder/szenen.png" alt="Szenen-Baukasten: eigene Szenen mit Vorschau, ohne dass eine Lampe leuchtet" width="860"><br><sub>Szenen-Baukasten: eigene Szenen mit Vorschau, ohne dass eine Lampe leuchtet</sub></p>
 
-## Was Sitz Light kann
+## Erste Schritte
 
-- **Automatik:** erkennt Takt und Liedteile (Intro, Groove, Build-up, Drop, Breakdown) und
-  wählt passende Szenen. Bricht die Musik weg, wird das Licht ruhig; am Drop steigt es wieder ein.
-- **Genre und Intensität:** ein Antippen gibt dem Licht den Charakter der Musik, von House
-  über die 70er bis heute, von ruhig bis Eskalation.
-- **Eigene Szenen:** im Baukasten festlegen, was welche Lampengruppe macht, mit Vorschau auf
-  dem Bühnenplan.
-- **Live eingreifen:** Szenen als große Knöpfe, Launchpad mit eigenen Knöpfen, Blinder, Strobe,
-  Blackout, frei belegbare Tasten.
-- **Jede DMX-Lampe:** über 2.000 Lampen in der Datenbank, eigene in wenigen Minuten angelegt.
-  Ausgabe über Art-Net oder USB-DMX.
-- **Sicherheit zuerst:** Moving Heads nur im sicheren Bereich, Strobe nur per Hand und nur
-  nach Freigabe, Laser gesperrt bis zur Freigabe, Blackout geht immer.
-- **Läuft ohne Internet,** ohne Konto und ohne Datensammlung. Fernbedienung per iPad oder
-  Handy im selben Netz, gekoppelt per PIN oder QR-Code.
+1. **Installieren** und starten (siehe [Installation](#installation)). Ohne Lizenz läuft Sitz
+   Light als Demo.
+2. **Lampen eintragen:** Einrichten → Lampen. Lampe in der Datenbank suchen, Adresse
+   übernehmen.
+3. **Ausgang wählen:** Art-Net-Node oder USB-DMX-Adapter eintragen. Zum Ausprobieren reicht
+   der Probe-Modus mit der 3D-Bühne, ganz ohne Lampen.
+4. **Bühne anordnen:** Lampen, Tanzfläche und Traversen im Bühnenplan platzieren. Moving
+   Heads einmal auf die vier Ecken der Tanzfläche einmessen.
+5. **Musik anschließen:** Audio-Eingang wählen oder das Tempo tippen.
+6. **Automatik starten,** Genre und Intensität wählen. Fertig.
+
+In der Software führt „Einrichten → Erste Schritte“ durch dieselben Punkte.
 
 ## Neu
+
+### Version 0.14.2 (13.12.2026)
+
+- **Verfolgen stimmt jetzt auch im Bild:** Die 3D-Bühne zeigt den Lichtkegel genau dort, wohin der Moving Head zielt. Beim Verfolgen endet er im gelben Ring. Der Prüfpunkt Mitte beim Einmessen wird jetzt mit eingerechnet, und Sitz Light zeigt je Moving Head, wie genau die Einmessung ist.
+- **Moving Heads bewegen sich ruhiger:** Sie beschleunigen und bremsen weich, statt ruckartig die Richtung zu wechseln. Unter Windows liefen Bewegungen bisher in ungleichen Schritten; das ist behoben. Auch die Bühne im Bild läuft flüssiger.
+- **Maße nur noch einmal eintragen:** Die Tanzfläche legst du im Bühnenplan fest, die Einmessung übernimmt sie. Die Höhe einer Lampe steht im Bühnenplan oder kommt von der Traverse, an der sie hängt. Passt eine ältere Einmessung nicht zur Fläche im Plan, fragt Sitz Light einmal nach, welcher Wert gelten soll.
+- **Plan und Wirklichkeit abgleichen:** Steht eine Lampe im Plan woanders, als die Einmessung ergibt, bietet Sitz Light „Lage aus Einmessung übernehmen“ an.
+- **Sitz Light sagt, warum etwas nicht geht:** Im Blackout sind Blinder, Strobe und Laser sichtbar gesperrt. Eine Taste ohne Wirkung nennt den Grund. Stehen die Moving Heads, weil kein Takt da ist, steht das da.
+- **Blackout und Laser:** Ein Laser lässt sich im Blackout nicht mehr einschalten und geht auch nach dem Blackout nicht von selbst an.
 
 ### Version 0.14.1 (13.12.2026)
 
@@ -69,21 +105,6 @@ Alle Versionen: **[Releases](../../releases)**.
 - **Neue Tasten:** J und K für langsameres und schnelleres Effekt-Tempo, V für Verfolgen, Komma und Punkt schieben den Takt etwas früher oder später. Deine eigene Tastenbelegung bleibt.
 - **Deine Einstellungen bleiben:** Lampen, Szenen, Genres, Farben und deine eigenen Anordnungen werden übernommen. Wer Live oder das Launchpad nie umgestellt hat, bekommt die neue Standard-Anordnung.
 
-### Version 0.13.0 (10.12.2026)
-
-- **Neue Bedienung: Spielen und Einrichten.** Es gibt nur noch drei Reiter: **Live**, **Launchpad** und **Einrichten**. Alles, was du vor der Show einstellst (Lampen, Bühne, Genres, Szenen, Musik, Sicherheit, Tasten, Programm), steht jetzt aufgeräumt in Einrichten. Alte Lesezeichen führen an die neue Stelle.
-- **Erste Schritte:** eine kurze Anleitung in sieben Schritten, von der ersten Lampe bis zur ersten Show. Jeder Schritt führt an die richtige Stelle und hakt sich von selbst ab.
-- **Live neu:** links die Bühne mit dem, was gerade leuchtet, in der Mitte die **Szenen als große Knöpfe**. Antippen hält eine Szene fest, nochmal antippen gibt sie an die Automatik zurück. Darunter Genre, Intensität, Farben und Momente. Hast du Live schon selbst angeordnet, fragt Sitz Light einmal, ob du die neue Anordnung übernehmen willst.
-- **Das Licht merkt, wenn die Musik wegbricht.** Fällt der Beat weg, hält sich das Licht nach etwa einem Takt zurück und wird ruhig. Vor einem Drop bleibt es gespannt und steigt mit dem Beat sofort wieder voll ein. Wie schnell es ganz ruhig wird, stellst du selbst ein.
-- **Eigene Szenen im Baukasten:** Lege fest, was jede Lampengruppe macht, zum Beispiel Bars als Lauflicht und Moving Heads langsam schwebend. Die Vorschau zeigt die Szene auf dem Bühnenplan, ohne dass eine Lampe leuchtet.
-- **Bühnenplan:** Zieh deine Lampen an ihren Platz und fasse sie zu Gruppen zusammen.
-- **Jedes Genre mit eigener Szenen-Sammlung und Rollen:** Du bestimmst, welche Szenen bei Intro, Groove, Build-up, Drop und Breakdown laufen, und welche Lampen die Show machen, ruhig im Hintergrund leuchten oder nur beim Drop einen Akzent setzen. Neu dabei: House, 70er, 80er, 90er, 2000er, 2010er, 2020er und Dance-Club-Edits.
-- **Klarere Wörter:** „Automatik“ statt „Director“, „Intensität“ (Ruhig, Normal, Wild, Eskalation) statt „Stimmung“, „Liedteil“ statt „Phrase“, „Farben“ statt „Farbstimmung“, „Anlass“ statt „Show“, „Lampe“ statt „Gerät“.
-- **Am Handy besser lesbar:** Blinder, Strobe und Laser in der Fußzeile sind ganz zu lesen, lange Genre-Namen werden nicht mehr abgeschnitten.
-- **iPad und Handy:** Gekoppelte Geräte bleiben gekoppelt. Zeigt ein Gerät nach dem Update trotzdem „nicht gekoppelt“ oder die alte Oberfläche, die Seite einmal neu laden und, falls nötig, unter Einrichten → Tasten & Fernbedienung neu koppeln.
-- **Deine Einstellungen bleiben:** Lampen, Anordnungen, eigene Szenen, eigene Shows (jetzt „Anlass“), Farben und Genres werden übernommen. Vor der Übernahme eigener Szenen legt Sitz Light eine Sicherungskopie an.
-- **Neue Empfehlung für den Licht-Rechner:** Mac mit Apple Silicon oder Intel-Mac ab etwa 2018 mit macOS ab 13, oder Windows 11 (Windows 10 läuft ohne Gewähr). Ältere Rechner bleiben als Fernbedienung im Browser nutzbar.
-
 ## Systemvoraussetzungen
 
 | System | Voraussetzung |
@@ -92,6 +113,7 @@ Alle Versionen: **[Releases](../../releases)**.
 | macOS (Apple Silicon) | M1 oder neuer, macOS 13 Ventura oder neuer |
 | macOS (Intel) | Intel-Mac ab etwa 2018 (4 Kerne, 8 GB), macOS 13 Ventura oder neuer |
 | iPad / iPhone / Browser | Fernbedienung im selben Netz, Safari ab 15 oder aktueller Browser |
+| Lampen | Art-Net-Node oder USB-DMX-Adapter mit eigenem Prozessor (Enttec-DMX-USB-Pro-Protokoll) |
 
 ## Installation
 
@@ -122,6 +144,7 @@ Für das beste Zusammenspiel von Musik und Licht empfehlen wir drei Bausteine:
 ## Als Nächstes geplant
 
 - **Mehr Ausfallsicherheit**: Sicherung der Show vor dem Gig, noch längere Dauertests.
+- **Takt im Live-Betrieb noch sicherer**: der Takt soll auch über lange Sets genau auf dem Schlag bleiben.
 - **Liedteile noch genauer**: lange Pausen vor dem Drop sicherer von Breakdowns unterscheiden, weniger Drops an falscher Stelle, die „1“ im Takt sicherer treffen.
 - **Takt bei langsamen Liedern**: langsamere Lieder sicherer erkennen; Art-Net-Nodes im Netz auf Knopfdruck finden.
 - **Verfolgen ausbauen**: Zielhöhe über dem Boden (zum Beispiel Brusthöhe), am iPad mehrere Finger für mehrere Moving Heads.
